@@ -1,0 +1,12 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.overlaytranslate'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'com.overlaytranslate'
+        minSdk 26
+        targetSdk 35
+        versionCode 1
+        versionName '1.0'
+    }
+}

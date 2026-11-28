@@ -1,0 +1,1 @@
+<resources><string name="app_name">Overlay Translate</string><string name="accessibility_description">Reads visible text to display Brazilian Portuguese translations in an overlay. Text is sent to Google Cloud Translation when configured.</string></resources>
